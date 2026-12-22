@@ -1,8 +1,8 @@
-# Privacy Policy for R.I.XLE
+# Privacy Policy for DunDash
 
 **Effective Date:** December 22, 2026
 
-Bluw Dev ("we", "our", or "us") built the mobile game **R.I.XLE** as a free, ad-supported app. This page informs players regarding our policies with the collection, use, and disclosure of information when using our game.
+Bluw Dev ("we", "our", or "us") built the mobile game **DunDash** as a free, ad-supported app. This page informs players regarding our policies with the collection, use, and disclosure of information when using our game.
 
 ## 1. Information Collection and Use
 Bluw Dev does not directly collect personally identifiable information (such as your name or email address) and does not require you to create an account. However, the game uses third-party advertising services that may collect certain device information to serve ads and measure performance, such as:
@@ -14,7 +14,7 @@ Bluw Dev does not directly collect personally identifiable information (such as 
 All game progress, settings, and preferences (such as audio volume) are saved locally on your device. This data is not sent to our servers and will be removed if you uninstall the app.
 
 ## 3. Third-Party Services
-R.I.XLE integrates third-party advertising SDKs that have their own privacy policies explaining how they handle data:
+DunDash integrates third-party advertising SDKs that have their own privacy policies explaining how they handle data:
 * [Google AdMob](https://policies.google.com/privacy)
 
 ## 4. Children's Privacy
